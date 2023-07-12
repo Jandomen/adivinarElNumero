@@ -1,5 +1,7 @@
 import random
 
+import utils.transport
+import utils.session
 def adivinar_numero():
    
     numero_secreto = random.randint(1, 100)
